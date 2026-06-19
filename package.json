@@ -1,0 +1,40 @@
+{
+  "name": "zajel-track",
+  "version": "0.1.0",
+  "description": "Pretty-print Zajel shipment tracking updates from the command line.",
+  "type": "module",
+  "bin": {
+    "zajel-track": "bin/zajel-track.js"
+  },
+  "files": [
+    "bin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node ./bin/zajel-track.js",
+    "check": "node --check ./bin/zajel-track.js",
+    "prepublishOnly": "npm run check"
+  },
+  "keywords": [
+    "zajel",
+    "tracking",
+    "cli",
+    "shipment"
+  ],
+  "author": "vincent0700",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vincent0700/zajel-track.git"
+  },
+  "bugs": {
+    "url": "https://github.com/vincent0700/zajel-track/issues"
+  },
+  "homepage": "https://github.com/vincent0700/zajel-track#readme",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
